@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap');
+
+* {
+    padding: 0px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: auto;
+    min-height: 100dvh;
+}
+
+header {
+    font-family: 'Dancing Script', cursive;
+    margin-bottom: 1%;
+    font-size: large;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border: 1px solid rgba(73, 73, 73, 0.51);
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.244);
+    width: 30%;
+    min-width: 250px;
+    max-width: 350px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    box-shadow: 0 1px 10px rgba(73, 73, 73, 0.51);
+
+}
+
+input[type="submit"] {
+    font-family: monospace;
+    font-weight: bold;
+    width: 105%;
+    margin-top: 10%;
+    background-color: #0077cc;
+    color: whitesmoke;
+    font-size: 1.5rem;
+    border-radius: 6px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #0f5c93;
+
+}
+
+label {
+    display: flex;
+    width: 100%;
+    margin-top: 5%;
+    font-family: 'Segoe UI';
+    font-size: medium;
+}
+
+input {
+    margin-bottom: 10px;
+    padding: 8px;
+    width: 100%;
+
+}
+
+input:focus {
+    outline: none;
+}
